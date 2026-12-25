@@ -21,6 +21,6 @@
   <text x="980" y="170" font-family="monospace" font-size="140" fill="#1f2a44" opacity="0.5">{ }</text>
   <text x="60" y="125" font-family="JetBrains Mono, Fira Code, monospace" font-size="56" font-weight="700" fill="#e2e8f0">Gaurav Pathak</text>
   <text x="60" y="165" font-family="JetBrains Mono, Fira Code, monospace" font-size="20" fill="#94a3b8">// software engineer · bangalore</text>
-  <text x="60" y="195" font-family="JetBrains Mono, Fira Code, monospace" font-size="16" fill="#64748b">building desktop &amp; mobile tools</text>
+  <text x="60" y="195" font-family="JetBrains Mono, Fira Code, monospace" font-size="16" fill="#64748b">building desktop &amp; mobile tools · ml data @ amazon</text>
   <rect x="60" y="230" width="220" height="3" fill="url(#accent)" filter="url(#glow)"/>
 </svg>
