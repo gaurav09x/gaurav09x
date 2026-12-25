@@ -16,9 +16,9 @@ Software engineer in Bangalore. I build desktop and mobile tools, mostly in Pyth
 - [remote-control](https://github.com/gaurav09x/remote-control) - Control a Windows PC from an Android phone over LAN or Tailscale. Python host, Kotlin app.
 - [KRIKORA](https://github.com/gaurav09x/KRIKORA) - Cricket intelligence platform: FastAPI backend, PostgreSQL, native Android app.
 - [pharmacy-website-pitch-pack](https://github.com/gaurav09x/pharmacy-website-pitch-pack) - Static pitch pack with two pharmacy website demos.
-- [Attestive](https://github.com/gaurav09x/Attestive) - Attestive project.
-- [Feedback app](https://github.com/gaurav09x/Feedback-app-Frontend) - Frontend and backend feedback app.
-- [Job Management Interface](https://github.com/gaurav09x/Job-Management-Interface-Frontend) - Frontend and backend job management app.
+- [Attestive](https://github.com/gaurav09x/Attestive) - Adaptive AI learning platform: assesses student knowledge, plans a route to a career goal, teaches at their level and proves mastery in code. FastAPI backend, React frontend.
+- [Feedback app](https://github.com/gaurav09x/Feedback-app-Frontend) - Feedback submission app: React + Vite frontend with TailwindCSS and a Node.js/Express backend. Live on Vercel.
+- [Job Management Interface](https://github.com/gaurav09x/Job-Management-Interface-Frontend) - Job management app: React + Vite frontend with TailwindCSS and a backend API. Live on Vercel.
 
 ## Contact
 
