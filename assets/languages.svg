@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152" role="img" aria-label="Most used languages">
+<defs>
+  <linearGradient id="lBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#111827"/></linearGradient>
+  <linearGradient id="lAcc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+  <pattern id="lGrid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#1a2236"/></pattern>
+  <linearGradient id="lScan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".10"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+  <radialGradient id="lGlow" cx=".1" cy=".05" r=".8"><stop offset="0" stop-color="#22d3ee" stop-opacity=".14"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="152" fill="url(#lBg)"/>
+<rect width="1200" height="152" fill="url(#lGrid)" opacity=".45"/>
+<rect width="1200" height="152" fill="url(#lGlow)"/>
+<rect width="1200" height="40" fill="url(#lScan)"><animate attributeName="y" values="-40;152" dur="9s" repeatCount="indefinite"/></rect>
+<rect x="0" y="0" width="4" height="152" fill="url(#lAcc)" opacity=".7"/>
+<circle cx="42" cy="42" r="4.5" fill="#22d3ee"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="58" y="47" font-family="Consolas,'Courier New',monospace" font-size="14" fill="#22d3ee" letter-spacing="3">LANGUAGES</text>
+<text x="1160" y="46" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#64748b" letter-spacing="2">BY CODE SIZE</text>
+<clipPath id="lBarClip"><rect x="40" y="68" width="0" height="16"><animate attributeName="width" values="0;1120" dur="1.3s" begin="0.15s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect></clipPath>
+<rect x="40" y="68" width="1120" height="16" rx="4" fill="#0f1526" stroke="#1e293b"/>
+<g clip-path="url(#lBarClip)">
+  <rect x="40" y="68" width="388.6" height="16" fill="#3572A5"><animate attributeName="opacity" values=".55;1;.55" dur="3.0s" begin="0.0s" repeatCount="indefinite"/></rect>
+  <rect x="428.6" y="68" width="377.4" height="16" fill="#e34c26"><animate attributeName="opacity" values=".55;1;.55" dur="3.4s" begin="0.25s" repeatCount="indefinite"/></rect>
+  <rect x="806.0" y="68" width="224.0" height="16" fill="#A97BFF"><animate attributeName="opacity" values=".55;1;.55" dur="3.8s" begin="0.5s" repeatCount="indefinite"/></rect>
+  <rect x="1030.0" y="68" width="58.2" height="16" fill="#3178c6"><animate attributeName="opacity" values=".55;1;.55" dur="4.2s" begin="0.75s" repeatCount="indefinite"/></rect>
+  <rect x="1088.2" y="68" width="26.9" height="16" fill="#663399"><animate attributeName="opacity" values=".55;1;.55" dur="4.6s" begin="1.0s" repeatCount="indefinite"/></rect>
+  <rect x="1115.1" y="68" width="17.9" height="16" fill="#f1e05a"><animate attributeName="opacity" values=".55;1;.55" dur="5.0s" begin="1.25s" repeatCount="indefinite"/></rect>
+  <rect x="1133.0" y="68" width="26.9" height="16" fill="#64748b"><animate attributeName="opacity" values=".55;1;.55" dur="5.4s" begin="1.5s" repeatCount="indefinite"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.35s" fill="freeze"/>
+  <rect x="40.0" y="104" width="10" height="10" rx="2" fill="#3572A5"/>
+  <text x="58.0" y="114" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#cbd5e1">Python</text>
+  <text x="58.0" y="134" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#64748b">34.7%</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.43s" fill="freeze"/>
+  <rect x="200.0" y="104" width="10" height="10" rx="2" fill="#e34c26"/>
+  <text x="218.0" y="114" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#cbd5e1">HTML</text>
+  <text x="218.0" y="134" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#64748b">33.7%</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.51s" fill="freeze"/>
+  <rect x="360.0" y="104" width="10" height="10" rx="2" fill="#A97BFF"/>
+  <text x="378.0" y="114" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#cbd5e1">Kotlin</text>
+  <text x="378.0" y="134" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#64748b">20.0%</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.59s" fill="freeze"/>
+  <rect x="520.0" y="104" width="10" height="10" rx="2" fill="#3178c6"/>
+  <text x="538.0" y="114" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#cbd5e1">TypeScript</text>
+  <text x="538.0" y="134" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#64748b">5.2%</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.67s" fill="freeze"/>
+  <rect x="680.0" y="104" width="10" height="10" rx="2" fill="#663399"/>
+  <text x="698.0" y="114" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#cbd5e1">CSS</text>
+  <text x="698.0" y="134" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#64748b">2.4%</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.75s" fill="freeze"/>
+  <rect x="840.0" y="104" width="10" height="10" rx="2" fill="#f1e05a"/>
+  <text x="858.0" y="114" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#cbd5e1">JavaScript</text>
+  <text x="858.0" y="134" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#64748b">1.6%</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.83s" fill="freeze"/>
+  <rect x="1000.0" y="104" width="10" height="10" rx="2" fill="#64748b"/>
+  <text x="1018.0" y="114" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#cbd5e1">Other</text>
+  <text x="1018.0" y="134" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#64748b">2.4%</text>
+</g>
+</svg>
