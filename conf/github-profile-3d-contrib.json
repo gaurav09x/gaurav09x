@@ -1,0 +1,19 @@
+{
+  "type": "normal",
+  "fileName": "profile-customize.svg",
+  "backgroundColor": "#0a0e1a",
+  "foregroundColor": "#cbd5e1",
+  "strongColor": "#67e8f9",
+  "weakColor": "#334155",
+  "radarColor": "#22d3ee",
+  "growingAnimation": true,
+  "contribColors": ["#0f1526", "#103643", "#155e75", "#22d3ee", "#67e8f9"],
+  "l10n": {
+    "commit": "commits",
+    "repo": "repos",
+    "review": "reviews",
+    "pullreq": "PRs",
+    "issue": "issues",
+    "contrib": "contributions"
+  }
+}
