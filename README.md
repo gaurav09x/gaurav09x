@@ -17,6 +17,20 @@
   <img src="assets/stack.svg" alt="Python, Go, C, C++, JavaScript, TypeScript, Kotlin, React, React Native, Tailwind CSS, Node.js, Express, FastAPI, Django, Flask, Android, PostgreSQL, MongoDB, TensorFlow, PyTorch, OpenCV, Git and Claude Code" width="100%" />
 </p>
 
+## GitHub stats
+
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub stats: 22 public repositories, 2 stars, 5 forks, 259 contributions and 151 commits in the last 12 months" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/languages.svg" alt="Most used languages by code size: Python 34.7%, HTML 33.7%, Kotlin 20.0%, TypeScript 5.2%, CSS 2.4%, JavaScript 1.6%, Other 2.4%" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/activity.svg" alt="Contributions in the last 14 days, 16 to 29 December: 3, 14, 4, 21, 55, 49, 79 and 28 contributions on active days" width="100%" />
+</p>
+
 ## Projects
 
 | Project | Description | Stack |
