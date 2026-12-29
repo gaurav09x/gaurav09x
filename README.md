@@ -24,10 +24,6 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gaurav09x/gaurav09x/output/pacman-contribution-graph-dark.svg" alt="Pac-Man game on my GitHub contributions grid" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/gaurav09x/gaurav09x/main/profile-3d-contrib/profile-customize.svg" alt="3D chart of my GitHub contributions over the last year" width="100%" />
 </p>
 
@@ -42,6 +38,10 @@
 | [Job Management Interface](https://github.com/gaurav09x/Job-Management-Interface-Frontend) | A job management app, live on Vercel. | React, Vite, Tailwind CSS, REST API |
 | [SkyWatch](https://github.com/gaurav09x/SkyWatch) | A weather forecast app. It shows real-time data for more than 200,000 locations worldwide. | React, OpenWeather API |
 | [AttenDrive](https://github.com/gaurav09x/AttenDrive) | A real-time driver behaviour detection system. It uses a CNN and facial landmarks. | Python, TensorFlow, OpenCV |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gaurav09x/gaurav09x/output/pacman-contribution-graph-dark.svg" alt="Pac-Man game on my GitHub contributions grid" width="100%" />
+</p>
 
 ## Contact
 
