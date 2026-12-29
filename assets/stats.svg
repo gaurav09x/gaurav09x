@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="GitHub stats for gaurav09x">
+<defs>
+  <linearGradient id="gBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#111827"/></linearGradient>
+  <linearGradient id="gAcc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+  <pattern id="gGrid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#1a2236"/></pattern>
+  <linearGradient id="gScan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".10"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+  <radialGradient id="gGlow" cx=".1" cy=".05" r=".8"><stop offset="0" stop-color="#22d3ee" stop-opacity=".14"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="260" fill="url(#gBg)"/>
+<rect width="1200" height="260" fill="url(#gGrid)" opacity=".45"/>
+<rect width="1200" height="260" fill="url(#gGlow)"/>
+<rect width="1200" height="54" fill="url(#gScan)"><animate attributeName="y" values="-54;260" dur="7s" repeatCount="indefinite"/></rect>
+<rect x="0" y="0" width="4" height="260" fill="url(#gAcc)" opacity=".7"/>
+<circle cx="42" cy="42" r="4.5" fill="#22d3ee"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="58" y="47" font-family="Consolas,'Courier New',monospace" font-size="14" fill="#22d3ee" letter-spacing="3">GITHUB STATS</text>
+<text x="1160" y="46" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="12" fill="#64748b" letter-spacing="2">@gaurav09x</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.1s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.5s" begin="0.1s" fill="freeze"/>
+    <rect x="40" y="70" width="212" height="156" rx="12" fill="#0f1526" stroke="#1e293b"/>
+    <text x="234" y="96" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="10" fill="#334155" letter-spacing="1">01</text>
+    <text x="62" y="106" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#94a3b8" letter-spacing="2">PUBLIC REPOS</text>
+    <text x="62" y="180" font-family="Consolas,'Courier New',monospace" font-size="46" font-weight="700" fill="url(#gAcc)" filter="url(#gTextGlow)">22</text>
+    <rect x="62" y="196" width="168" height="2" fill="#1e293b"/>
+    <rect x="62" y="196" width="0" height="2" fill="url(#gAcc)" opacity=".9"><animate attributeName="width" values="0;168" dur="0.9s" begin="0.25s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+    <text x="62" y="218" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#64748b">public repositories</text>
+  </g>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.19s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.5s" begin="0.19s" fill="freeze"/>
+    <rect x="267" y="70" width="212" height="156" rx="12" fill="#0f1526" stroke="#1e293b"/>
+    <text x="461" y="96" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="10" fill="#334155" letter-spacing="1">02</text>
+    <text x="289" y="106" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#94a3b8" letter-spacing="2">TOTAL STARS</text>
+    <text x="289" y="180" font-family="Consolas,'Courier New',monospace" font-size="46" font-weight="700" fill="url(#gAcc)" filter="url(#gTextGlow)">2</text>
+    <rect x="289" y="196" width="168" height="2" fill="#1e293b"/>
+    <rect x="289" y="196" width="0" height="2" fill="url(#gAcc)" opacity=".9"><animate attributeName="width" values="0;168" dur="0.9s" begin="0.34s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+    <text x="289" y="218" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#64748b">across all repos</text>
+  </g>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.28s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.5s" begin="0.28s" fill="freeze"/>
+    <rect x="494" y="70" width="212" height="156" rx="12" fill="#0f1526" stroke="#1e293b"/>
+    <text x="688" y="96" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="10" fill="#334155" letter-spacing="1">03</text>
+    <text x="516" y="106" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#94a3b8" letter-spacing="2">TOTAL FORKS</text>
+    <text x="516" y="180" font-family="Consolas,'Courier New',monospace" font-size="46" font-weight="700" fill="url(#gAcc)" filter="url(#gTextGlow)">5</text>
+    <rect x="516" y="196" width="168" height="2" fill="#1e293b"/>
+    <rect x="516" y="196" width="0" height="2" fill="url(#gAcc)" opacity=".9"><animate attributeName="width" values="0;168" dur="0.9s" begin="0.43s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+    <text x="516" y="218" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#64748b">across all repos</text>
+  </g>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.37s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.5s" begin="0.37s" fill="freeze"/>
+    <rect x="721" y="70" width="212" height="156" rx="12" fill="#0f1526" stroke="#1e293b"/>
+    <text x="915" y="96" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="10" fill="#334155" letter-spacing="1">04</text>
+    <text x="743" y="106" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#94a3b8" letter-spacing="2">CONTRIBUTIONS</text>
+    <text x="743" y="180" font-family="Consolas,'Courier New',monospace" font-size="46" font-weight="700" fill="url(#gAcc)" filter="url(#gTextGlow)">259</text>
+    <rect x="743" y="196" width="168" height="2" fill="#1e293b"/>
+    <rect x="743" y="196" width="0" height="2" fill="url(#gAcc)" opacity=".9"><animate attributeName="width" values="0;168" dur="0.9s" begin="0.52s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+    <text x="743" y="218" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#64748b">in the last 12 months</text>
+  </g>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.46s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur="0.5s" begin="0.46s" fill="freeze"/>
+    <rect x="948" y="70" width="212" height="156" rx="12" fill="#0f1526" stroke="#1e293b"/>
+    <text x="1142" y="96" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-size="10" fill="#334155" letter-spacing="1">05</text>
+    <text x="970" y="106" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#94a3b8" letter-spacing="2">COMMITS</text>
+    <text x="970" y="180" font-family="Consolas,'Courier New',monospace" font-size="46" font-weight="700" fill="url(#gAcc)" filter="url(#gTextGlow)">151</text>
+    <rect x="970" y="196" width="168" height="2" fill="#1e293b"/>
+    <rect x="970" y="196" width="0" height="2" fill="url(#gAcc)" opacity=".9"><animate attributeName="width" values="0;168" dur="0.9s" begin="0.61s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+    <text x="970" y="218" font-family="Consolas,'Courier New',monospace" font-size="11" fill="#64748b">in the last 12 months</text>
+  </g>
+</g>
+<defs><filter id="gTextGlow" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+</svg>
